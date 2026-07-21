@@ -5,6 +5,7 @@ namespace Database\Seeders;
 use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
+use App\Models\Posts;
 
 class DatabaseSeeder extends Seeder
 {
@@ -23,5 +24,18 @@ class DatabaseSeeder extends Seeder
             'email' => 'admin@example.com',
             'password' => 'admin123',
         ]);
+
+        Posts::create([
+            'title' => 'Judul Berita 1',
+            'content' => 'Isi berita 1',
+            'user_id' => 1,
+        ]);
+
+        Posts::create([
+            'title' => 'Judul Berita 2',
+            'content' => 'Isi berita 2',
+            'user_id' => 1,
+        ]);
+
     }
 }
